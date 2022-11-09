@@ -36,3 +36,6 @@ WinDLX is the reference emulator for the DLX architecture it dates back to Windo
 * Trap are not implemented, so no trap stall is accounted for. This will give a minimum of 3 stalls less than WinDLX.
 * The IR register is not shown on the register list due to it being a segmented processor, there is one IR per stage.
 * Instructions and OpCodes are completely different as there is no way around this. WinDLX is closed source and there is no documentation left of what codes were used to assemble the instructions. And the DLX architectures has no definitive OpCodes, not even in the book it was defined includes a table for those.
+
+
+[Back to Home](https://github.com/Kakoluz/THUMDER_Core/wiki)
